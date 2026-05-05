@@ -1,0 +1,6 @@
+report.md
+__pycache__/
+*.pyc
+*.pyo
+.env
+.claude/
